@@ -1,0 +1,72 @@
+{
+  "eventos": [
+    {
+      "id": 1,
+      "titulo": "Conferencia de Inteligencia Artificial en la Educación Superior",
+      "tipo": "Conferencia",
+      "publicoObjetivo": "Estudiantes y Docentes",
+      "fecha": "2026-12-18",
+      "hora": "10:00",
+      "lugar": "Auditorio Principal - Pabellón A",
+      "ponente": "Dr. Carlos Mendoza Quispe",
+      "cupos": 120,
+      "descripcion": "Análisis de tendencias actuales de inteligencia artificial generativa aplicadas a la investigación y docencia universitaria."
+    },
+    {
+      "id": 2,
+      "titulo": "Taller Práctico de Desarrollo Frontend con React y APIs REST",
+      "tipo": "Taller",
+      "publicoObjetivo": "Estudiantes",
+      "fecha": "2026-12-20",
+      "hora": "15:00",
+      "lugar": "Laboratorio de Cómputo 302",
+      "ponente": "Ing. Lucía Paredes Huamán",
+      "cupos": 40,
+      "descripcion": "Construcción paso a paso de componentes reutilizables, consumo de servicios REST con Axios y pruebas automatizadas con Jest."
+    },
+    {
+      "id": 3,
+      "titulo": "Seminario de Metodología de la Investigación y Redacción Científica",
+      "tipo": "Seminario",
+      "publicoObjetivo": "Docentes",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "lugar": "Sala de Conferencias Virtual / Zoom",
+      "ponente": "Dra. Patricia Rojas Vargas",
+      "cupos": 80,
+      "descripcion": "Lineamientos para la publicación en revistas indexadas, revisión por pares y uso ético de herramientas digitales."
+    }
+  ],
+  "participantes": [
+    {
+      "id": 1,
+      "nombre": "Diego Alejandro Flores",
+      "correo": "dflores@universidad.edu.pe",
+      "rol": "Estudiante",
+      "codigo": "202410452",
+      "facultad": "Ingeniería de Sistemas"
+    },
+    {
+      "id": 2,
+      "nombre": "María Fernanda Salazar",
+      "correo": "msalazar@universidad.edu.pe",
+      "rol": "Docente",
+      "codigo": "DOC-0084",
+      "facultad": "Ciencias de la Computación"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": 1,
+      "eventoId": 1,
+      "participanteId": 1,
+      "fechaInscripcion": "2026-12-10"
+    },
+    {
+      "id": 2,
+      "eventoId": 1,
+      "participanteId": 2,
+      "fechaInscripcion": "2026-12-11"
+    }
+  ]
+}
